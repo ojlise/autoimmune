@@ -1161,17 +1161,21 @@ const SITES = {rheum: ["RheumAtlas", "https://ojlise.github.io/rheumatology/#"],
          "ref"  reference only: {ref},
          "news" item with no condition page: {id:null, date, title, text, href}.
    ref is [title, url] of a page actually read. text is a plain sentence in your own words. */
-const SITE_UPDATED = "2026-11-28";
+const SITE_UPDATED = "2026-12-05";
 const WATCH = [
-["Povetacicept (investigational BAFF/APRIL blocker) for IgA nephropathy — FDA accelerated-approval decision due Nov 30, 2026", "igan"],
+["Povetacicept (investigational BAFF/APRIL blocker) for IgA nephropathy — FDA accelerated-approval review extended; decision due by Feb 28, 2027", "igan"],
+["Imsidolimab (investigational IL-36 receptor antibody) for generalized pustular psoriasis — FDA target action date Dec 12, 2026", "psoriasis"],
 ["Saroglitazar for primary biliary cholangitis — FDA review continues after a Nov 2026 complete response letter tied to manufacturing-site observations; no new date announced", "pbc"],
 ["Zasocitinib (investigational oral TYK2 inhibitor) for moderate to severe plaque psoriasis — FDA decision expected Q1 2027", "psoriasis"],
 ["Vedolizumab for children 2 and older with UC or Crohn's — FDA decision expected Q1 2027", "uc"],
-["Ritlecitinib and upadacitinib for non-segmental vitiligo — regulatory submissions after positive 2026 phase 3 trials", "vitiligo"],
+["Ritlecitinib for non-segmental vitiligo — regulatory submissions after positive 2026 phase 3 trials", "vitiligo"],
 ["Zimislecel (stem-cell–derived islets) for type 1 diabetes with severe hypoglycemia — 2026 filings planned", "t1d"]
 ];
 const WEEKLY = [
-{added:"2026-11-28", id:"pbc", kind:"upd", date:"2026-11-26", text:"The FDA did not approve saroglitazar for PBC by its Nov 27 target date. Zydus disclosed a complete response letter linked to unresolved inspection findings at its Moraiya manufacturing plant, not to the clinical trial data. The company says it is fixing the findings; no new decision date has been given, so saroglitazar remains investigational in the US.", ref:["Elets eHealth: Zydus saroglitazar gets USFDA complete response letter (Nov 27, 2026)","https://ehealth.eletsonline.com/2026/11/zydus-saroglitazar-usfda-crl/"]}
+{added:"2026-11-28", id:"pbc", kind:"upd", date:"2026-11-26", text:"The FDA did not approve saroglitazar for PBC by its Nov 27 target date. Zydus disclosed a complete response letter linked to unresolved inspection findings at its Moraiya manufacturing plant, not to the clinical trial data. The company says it is fixing the findings; no new decision date has been given, so saroglitazar remains investigational in the US.", ref:["Elets eHealth: Zydus saroglitazar gets USFDA complete response letter (Nov 27, 2026)","https://ehealth.eletsonline.com/2026/11/zydus-saroglitazar-usfda-crl/"]},
+{added:"2026-12-05", id:"igan", kind:"upd", date:"2026-11-25", text:"The FDA did not decide on povetacicept by its Nov 30 target date. Vertex said its answer to a late FDA information request was classed as a major amendment, so the review was extended by up to three months, to Feb 28, 2027. This is neither an approval nor a rejection; povetacicept remains investigational. In the phase 3 RAINIER interim analysis it cut proteinuria by about half versus placebo at 36 weeks.", ref:["HCPLive: FDA extends povetacicept review in IgA nephropathy to February 2027 (Nov 30, 2026)","https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"]},
+{added:"2026-12-05", id:"vitiligo", kind:"upd", date:"2026-11-23", text:"The FDA approved oral upadacitinib (Rinvoq, AbbVie), 15 mg once daily, for non-segmental vitiligo in adults and children 12 and older. It is the first approved systemic (whole-body) treatment for vitiligo. In the Viti-Up-1 and -2 trials about a quarter of patients reached 75% facial repigmentation at 48 weeks, versus 6–7% on placebo. JAK-inhibitor label warnings (serious infections, heart events, cancer, blood clots) apply.", ref:["AJMC: FDA approves upadacitinib as first systemic therapy for vitiligo (Nov 24, 2026)","https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"]},
+{added:"2026-12-05", id:"vitiligo", kind:"tx", group:"Phototherapy and systemic", text:"Oral upadacitinib (Rinvoq) 15 mg daily — FDA-approved Nov 2026 for non-segmental vitiligo in patients 12 and older; repigmentation is slow (results judged at about one year); JAK-inhibitor safety warnings apply.", ref:["AJMC: FDA approves upadacitinib as first systemic therapy for vitiligo (Nov 24, 2026)","https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"]}
 ];
 /* ===== WEEKLY-UPDATES-END ===== */
 const EXTRA_UPD = (IMP.ref.EXTRA_UPD || []).slice();
